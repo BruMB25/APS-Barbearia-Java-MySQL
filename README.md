@@ -4,14 +4,26 @@ Projeto acadêmico em Java Swing, JDBC e MySQL para gerenciamento de clientes, s
 
 ## Integrantes
 
-| Nome | RA |
-| --- | --- |
-| BRUNO MILANI BARRETO | R819957 |
-| GUILHERME HENRIQUE JERÔNIMO DE LIMA | R677044 |
-| MATHEUS HENRIQUE GUILLEN DA SILVA ARAÚJO | R820424 |
-| MATHEUS VICTOR DOS SANTOS | R835CJ5 |
-| PEDRO HENRIQUE GOMES DE LIMA | R8501E9 |
-| YASMIN GOUVÊA DA SILVA | R857573 |
+- BRUNO MILANI BARRETO
+- GUILHERME HENRIQUE JERÔNIMO DE LIMA
+- MATHEUS HENRIQUE GUILLEN DA SILVA ARAÚJO
+- MATHEUS VICTOR DOS SANTOS
+- PEDRO HENRIQUE GOMES DE LIMA
+- YASMIN GOUVÊA DA SILVA
+
+## Arquitetura e competências demonstradas
+
+```mermaid
+flowchart LR
+    V[Interface Swing] --> C[Controllers]
+    C --> D[Interface DAO]
+    D --> J[Implementações JDBC]
+    J --> M[(MySQL)]
+```
+
+- Separação de responsabilidades entre interface, regras de negócio e persistência.
+- Contrato DAO genérico, validações e tratamento de exceções.
+- Consultas parametrizadas e transações para manter a integridade dos agendamentos.
 
 ## Funcionalidades
 
